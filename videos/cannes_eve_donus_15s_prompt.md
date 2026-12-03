@@ -1,6 +1,6 @@
 # Cannes: "Eve Dönüş" (15 sn, Seedance 2.5, 3 saniyelik blok şablonu)
 
-**Hikâye:** Akşam şehirde araba sürüyor, eve geliyor, pikabı Cannes'ın üstüne koyuyor, S rafından plağı çekip çalıştırıyor.
+**Hikâye:** Akşam İzmir Kordon'da araba sürüyor, Alsancak'taki evine geliyor, pikabı Cannes'ın üstüne koyuyor, S rafından plağı çekip çalıştırıyor.
 **Ayarlar:**
 - Model: Seedance 2.5, Reference to Video
 - Süre: **15 sn**
@@ -29,15 +29,15 @@
 @Image 6 defines my living room: keep its walls, sofa, floor and lighting style.
 
 **0–3 sec**
-Drone glides low over a city avenue at blue hour.
-A dark sedan with no logos drives smoothly through the traffic.
-Camera moves toward the rolled-down driver's window.
-I am clearly visible inside, calm and relaxed.
+Drone glides low over the İzmir Kordon seafront in Turkey at blue hour.
+Tall palm trees line the waterfront, the calm Aegean bay glows with city lights, a ferry crosses in the distance.
+A dark sedan with no logos drives smoothly along the coastal road.
+Camera moves toward the rolled-down driver's window; I am clearly visible inside, calm and relaxed.
 
 **3–6 sec**
 Close-up through the open window.
-I drive while looking forward, city lights slide across my face.
-The car turns into a quiet residential street.
+I drive while looking forward, warm İzmir street lights and the sea slide past behind me.
+The car turns into a quiet Alsancak side street with old stone houses, bay windows and bougainvillea.
 It stops in front of a modern apartment building with warm windows.
 
 **6–9 sec**
@@ -58,7 +58,7 @@ Soft vinyl crackle, then warm jazz begins.
 Slow camera pull-back: I sit in the armchair beside the table, eyes closed, listening.
 Final wide shot holds on the glowing silver table and the spinning record.
 
-Audio: soft city ambience and car engine hum, car door closing, front door opening, footsteps, vinyl crackle, then warm jazz music. No dialogue.
+Audio: soft seaside city ambience with distant seagulls and car engine hum, car door closing, front door opening, footsteps, vinyl crackle, then warm jazz music. No dialogue.
 No text, no logos, no brand names, no extra furniture of the same style.
 ```
 
